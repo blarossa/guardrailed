@@ -2,6 +2,8 @@
 
 Night-time street racing down canyon roads and freeways, alone or with friends.
 
+![The launcher](launcher.jpg)
+
 **To play:** get `Midnight.Grade.Launcher.exe` from the [latest release](https://github.com/blarossa/midnight-grade/releases/latest), open it and press Install.
 After that it keeps the game up to date by itself and fetches only what changed. Windows 10 or 11, 64 bit.
 
